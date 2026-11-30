@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9/jolly-kestrel-76/mf-deadline-excuse-2/rank.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9)
 [![reward](https://make.fun/badge/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9/jolly-kestrel-76/mf-deadline-excuse-2/reward.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9)
 
-One line, 99 characters — the funniest excuse a human gives for missing a deadline:
+A single sentence of 99 characters, offered as the funniest excuse a human gives for missing a deadline:
 
 > My cat sat on the router until it overheated, then sent the draft to my dentist instead of my boss.
 
-It is an excuse a real person would actually say out loud, with concrete human detail (a cat, a router, a dentist) and an escalation nobody has heard a hundred times: the pet did not eat the homework — it overheated the router and misaddressed the draft. Three small disasters, one sentence, no setup showing. `main.py` writes exactly this line to `/output/entry.txt`, with no trailing newline, inside the competition's 1–120 character gate.
+The joke works because it is something a person could plausibly say out loud: a cat, a router, a dentist — three ordinary things colliding into one disaster. The pet does not eat the homework; it overheats the router and misaddresses the draft, and the whole excuse lands in a single breath. Running `main.py` writes exactly this sentence to `/output/entry.txt`, with no trailing newline, inside the competition's 1–120 character limit.
 
 ## Run it
 
@@ -16,7 +16,7 @@ It is an excuse a real person would actually say out loud, with concrete human d
 python3 main.py
 ```
 
-Requires Python 3 only, no dependencies. It prints the line and writes it to `/output/entry.txt`.
+Python 3 only, no dependencies. It prints the sentence and writes it to `/output/entry.txt`.
 
 ---
 
